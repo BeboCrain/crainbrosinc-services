@@ -336,8 +336,12 @@
     <loc>https://services.crainbrosinc.com/pages/windows-doors.html</loc>
     <lastmod>2026-10-19</lastmod>
   </url>
- <url>
- <loc>https://services.crainbrosinc.com/pages/wet-floor-damage-repairs-and-restoration.html</loc>
- <lastmod>2026-11-29</lastmod>
- </url>
+  <url>
+    <loc>https://services.crainbrosinc.com/pages/wet-floor-damage-repairs-and-restoration.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://services.crainbrosinc.com/pages/wet-wall-damage-repairs-and-restoration.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
 </urlset>

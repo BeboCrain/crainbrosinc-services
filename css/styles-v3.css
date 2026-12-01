@@ -2161,3 +2161,44 @@ html body a.pc002-inline-cross-link:visited {
 
 }
 /* CBI WET-FLOOR-DAMAGE wet-floor-damage END */
+/* CBI WET-WALL-DAMAGE wet-wall-damage comparator-corrected scope START */
+.wet-wall-damage-page .text-link,
+.wet-wall-damage-page .text-link:visited,
+.wet-wall-damage-page .external-link,
+.wet-wall-damage-page .external-link:visited,
+.wet-wall-damage-page p a:not(.foundation-orange-cta),
+.wet-wall-damage-page article a:not(.foundation-orange-cta){color:#EC6017!important;font-weight:700;text-decoration:none}
+.wet-wall-damage-page .text-link:hover,
+.wet-wall-damage-page .external-link:hover,
+.wet-wall-damage-page p a:not(.foundation-orange-cta):hover,
+.wet-wall-damage-page article a:not(.foundation-orange-cta):hover{color:#c94c0e!important;text-decoration:underline;text-underline-offset:3px}
+.wet-wall-damage-page .text-link:focus-visible,
+.wet-wall-damage-page .external-link:focus-visible{outline:3px solid #EC6017;outline-offset:3px}
+.wet-wall-damage-hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:2rem;align-items:center}
+.wet-wall-damage-hero-copy,.wet-wall-damage-section-copy{min-width:0}
+.wet-wall-damage-hero-figure,
+.wet-wall-damage-photo-card{min-width:0;margin:0;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:#0B1220;box-shadow:0 14px 30px rgba(0,0,0,.22);justify-self:center;width:100%}
+.wet-wall-damage-hero-figure{max-width:500px}
+.wet-wall-damage-photo-card{max-width:520px}
+.wet-wall-damage-photo-stack{display:grid;gap:1.25rem;min-width:0;align-content:start}
+.wet-wall-damage-hero-photo{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;background:#0B1220}
+.wet-wall-damage-photo{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:center;background:#0B1220;margin:0 auto}
+.wet-wall-damage-hero-figure figcaption,
+.wet-wall-damage-photo-card figcaption{display:block;padding:.75rem .9rem .9rem;color:#d8e0f3;background:#0B1220;line-height:1.45}
+.wet-wall-damage-hero-figure figcaption strong,
+.wet-wall-damage-photo-card figcaption strong{display:block;color:#fff;margin-bottom:.3rem}
+.wet-wall-damage-hero-figure figcaption span,
+.wet-wall-damage-photo-card figcaption span{display:block;color:#d8e0f3}
+.wet-wall-damage-section-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.72fr);gap:2rem;align-items:center}
+.wet-wall-damage-section-grid-reverse{grid-template-columns:minmax(260px,.72fr) minmax(0,1.55fr)}
+.wet-wall-damage-section-grid-reverse .wet-wall-damage-section-copy{order:2}
+.wet-wall-damage-section-grid-reverse .wet-wall-damage-photo-card{order:1}
+@media (max-width:800px){
+.wet-wall-damage-hero-grid,.wet-wall-damage-section-grid,.wet-wall-damage-section-grid-reverse{grid-template-columns:1fr}
+.wet-wall-damage-section-grid-reverse .wet-wall-damage-section-copy,.wet-wall-damage-section-grid-reverse .wet-wall-damage-photo-card{order:initial}
+.wet-wall-damage-hero-figure{order:2;max-width:500px}
+.wet-wall-damage-photo-card{max-width:520px}
+.wet-wall-damage-page .foundation-orange-cta{width:100%;min-width:0}
+.wet-wall-damage-hero-photo,.wet-wall-damage-photo{max-height:none}
+}
+/* CBI WET-WALL-DAMAGE wet-wall-damage comparator-corrected scope END */
