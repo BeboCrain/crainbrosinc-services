@@ -2202,3 +2202,44 @@ html body a.pc002-inline-cross-link:visited {
 .wet-wall-damage-hero-photo,.wet-wall-damage-photo{max-height:none}
 }
 /* CBI WET-WALL-DAMAGE wet-wall-damage comparator-corrected scope END */
+/* CBI WET-CEILING-DAMAGE wet-ceiling-damage comparator-corrected scope START */
+.wet-ceiling-damage-page .text-link,
+.wet-ceiling-damage-page .text-link:visited,
+.wet-ceiling-damage-page .external-link,
+.wet-ceiling-damage-page .external-link:visited,
+.wet-ceiling-damage-page p a:not(.foundation-orange-cta),
+.wet-ceiling-damage-page article a:not(.foundation-orange-cta){color:#EC6017!important;font-weight:700;text-decoration:none}
+.wet-ceiling-damage-page .text-link:hover,
+.wet-ceiling-damage-page .external-link:hover,
+.wet-ceiling-damage-page p a:not(.foundation-orange-cta):hover,
+.wet-ceiling-damage-page article a:not(.foundation-orange-cta):hover{color:#c94c0e!important;text-decoration:underline;text-underline-offset:3px}
+.wet-ceiling-damage-page .text-link:focus-visible,
+.wet-ceiling-damage-page .external-link:focus-visible{outline:3px solid #EC6017;outline-offset:3px}
+.wet-ceiling-damage-hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:2rem;align-items:center}
+.wet-ceiling-damage-hero-copy,.wet-ceiling-damage-section-copy{min-width:0}
+.wet-ceiling-damage-hero-figure,
+.wet-ceiling-damage-photo-card{min-width:0;margin:0;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:#0B1220;box-shadow:0 14px 30px rgba(0,0,0,.22);justify-self:center;width:100%}
+.wet-ceiling-damage-hero-figure{max-width:500px}
+.wet-ceiling-damage-photo-card{max-width:520px}
+.wet-ceiling-damage-photo-stack{display:grid;gap:1.25rem;min-width:0;align-content:start}
+.wet-ceiling-damage-hero-photo{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;background:#0B1220}
+.wet-ceiling-damage-photo{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:center;background:#0B1220;margin:0 auto}
+.wet-ceiling-damage-hero-figure figcaption,
+.wet-ceiling-damage-photo-card figcaption{display:block;padding:.75rem .9rem .9rem;color:#d8e0f3;background:#0B1220;line-height:1.45}
+.wet-ceiling-damage-hero-figure figcaption strong,
+.wet-ceiling-damage-photo-card figcaption strong{display:block;color:#fff;margin-bottom:.3rem}
+.wet-ceiling-damage-hero-figure figcaption span,
+.wet-ceiling-damage-photo-card figcaption span{display:block;color:#d8e0f3}
+.wet-ceiling-damage-section-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.72fr);gap:2rem;align-items:center}
+.wet-ceiling-damage-section-grid-reverse{grid-template-columns:minmax(260px,.72fr) minmax(0,1.55fr)}
+.wet-ceiling-damage-section-grid-reverse .wet-ceiling-damage-section-copy{order:2}
+.wet-ceiling-damage-section-grid-reverse .wet-ceiling-damage-photo-card{order:1}
+@media (max-width:800px){
+.wet-ceiling-damage-hero-grid,.wet-ceiling-damage-section-grid,.wet-ceiling-damage-section-grid-reverse{grid-template-columns:1fr}
+.wet-ceiling-damage-section-grid-reverse .wet-ceiling-damage-section-copy,.wet-ceiling-damage-section-grid-reverse .wet-ceiling-damage-photo-card{order:initial}
+.wet-ceiling-damage-hero-figure{order:2;max-width:500px}
+.wet-ceiling-damage-photo-card{max-width:520px}
+.wet-ceiling-damage-page .foundation-orange-cta{width:100%;min-width:0}
+.wet-ceiling-damage-hero-photo,.wet-ceiling-damage-photo{max-height:none}
+}
+/* CBI WET-CEILING-DAMAGE wet-ceiling-damage comparator-corrected scope END */
