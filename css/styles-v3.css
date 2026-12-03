@@ -2366,3 +2366,44 @@ html body a.pc002-inline-cross-link:visited {
 .structural-wall-damage-repairs-hero-photo,.structural-wall-damage-repairs-photo{max-height:none}
 }
 /* CBI STRUCTURAL-WALL-DAMAGE structural-wall-damage-repairs comparator-corrected scope END */
+/* CBI STRUCTURAL-FLOOR-DAMAGE service comparator-corrected scope START */
+.service-page .text-link,
+.service-page .text-link:visited,
+.service-page .external-link,
+.service-page .external-link:visited,
+.service-page p a:not(.foundation-orange-cta),
+.service-page article a:not(.foundation-orange-cta){color:#EC6017!important;font-weight:700;text-decoration:none}
+.service-page .text-link:hover,
+.service-page .external-link:hover,
+.service-page p a:not(.foundation-orange-cta):hover,
+.service-page article a:not(.foundation-orange-cta):hover{color:#c94c0e!important;text-decoration:underline;text-underline-offset:3px}
+.service-page .text-link:focus-visible,
+.service-page .external-link:focus-visible{outline:3px solid #EC6017;outline-offset:3px}
+.service-hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);gap:2rem;align-items:center}
+.service-hero-copy,.service-section-copy{min-width:0}
+.service-hero-figure,
+.service-photo-card{min-width:0;margin:0;overflow:hidden;border:1px solid var(--border);border-radius:18px;background:#0B1220;box-shadow:0 14px 30px rgba(0,0,0,.22);justify-self:center;width:100%}
+.service-hero-figure{max-width:500px}
+.service-photo-card{max-width:520px}
+.service-photo-stack{display:grid;gap:1.25rem;min-width:0;align-content:start}
+.service-hero-photo{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;background:#0B1220}
+.service-photo{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;object-position:center;background:#0B1220;margin:0 auto}
+.service-hero-figure figcaption,
+.service-photo-card figcaption{display:block;padding:.75rem .9rem .9rem;color:#d8e0f3;background:#0B1220;line-height:1.45}
+.service-hero-figure figcaption strong,
+.service-photo-card figcaption strong{display:block;color:#fff;margin-bottom:.3rem}
+.service-hero-figure figcaption span,
+.service-photo-card figcaption span{display:block;color:#d8e0f3}
+.service-section-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.72fr);gap:2rem;align-items:center}
+.service-section-grid-reverse{grid-template-columns:minmax(260px,.72fr) minmax(0,1.55fr)}
+.service-section-grid-reverse .service-section-copy{order:2}
+.service-section-grid-reverse .service-photo-card{order:1}
+@media (max-width:800px){
+.service-hero-grid,.service-section-grid,.service-section-grid-reverse{grid-template-columns:1fr}
+.service-section-grid-reverse .service-section-copy,.service-section-grid-reverse .service-photo-card{order:initial}
+.service-hero-figure{order:2;max-width:500px}
+.service-photo-card{max-width:520px}
+.service-page .foundation-orange-cta{width:100%;min-width:0}
+.service-hero-photo,.service-photo{max-height:none}
+}
+/* CBI STRUCTURAL-FLOOR-DAMAGE service comparator-corrected scope END */
